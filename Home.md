@@ -1,6 +1,6 @@
 # Welcome to the cmg-data-ingest wiki!
 
-## What is FHIR?
+## What is FHIR? 
 Fast Healthcare Interoperability Resource (FHIR) is a Health Level (HL) 7 standard for exchanging healthcare information electronically. The FHIR standard is built using resources which when used by themselves or in combination can represent a wide array of data. These base set of resources are enough for most use cases and extensions are available for any information that cannot be structured using base resources. 
 
 https://www.hl7.org/fhir/overview.html 
