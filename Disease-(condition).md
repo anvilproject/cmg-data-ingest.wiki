@@ -14,4 +14,5 @@ Information regarding the disease or phenotypes of an unknown disease
 
 ## Linked issues
 https://github.com/torstees/cmg-data-ingest/labels/HPO
+
 https://github.com/torstees/cmg-data-ingest/labels/phenotype
