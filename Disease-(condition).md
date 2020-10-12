@@ -13,6 +13,6 @@ https://www.hl7.org/fhir/observation-definitions.html#Observation
 Information regarding the disease or phenotypes of an unknown disease
 
 ## Linked issues
-https://github.com/torstees/cmg-data-ingest/labels/HPO
+https://github.com/anvilproject/cmg-data-ingest/labels/HPO
 
-https://github.com/torstees/cmg-data-ingest/labels/phenotype
+https://github.com/anvilproject/cmg-data-ingest/labels/phenotype
