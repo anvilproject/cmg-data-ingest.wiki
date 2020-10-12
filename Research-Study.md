@@ -10,6 +10,7 @@ https://www.hl7.org/fhir/researchstudy.html
 Represent the dbGaP study
 
 ## Linked issues
-https://github.com/torstees/cmg-data-ingest/labels/researchstudy
-https://github.com/torstees/cmg-data-ingest/labels/id
+https://github.com/anvilproject/cmg-data-ingest/labels/researchstudy
+
+https://github.com/anvilproject/cmg-data-ingest/labels/id
 
