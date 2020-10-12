@@ -9,4 +9,4 @@ https://www.hl7.org/fhir/task-definitions.html#Task
 
 
 ## Linked issues
-https://github.com/torstees/cmg-data-ingest/labels/sequencing
+https://github.com/anvilproject/cmg-data-ingest/labels/sequencing
