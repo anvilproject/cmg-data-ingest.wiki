@@ -9,4 +9,4 @@ https://www.hl7.org/fhir/specimen-definitions.html#Specimen
 Research sample mapping. 
 
 ## Linked issues
-https://github.com/torstees/cmg-data-ingest/labels/sample
+https://github.com/anvilproject/cmg-data-ingest/labels/sample
