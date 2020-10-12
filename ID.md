@@ -7,4 +7,4 @@
 
 
 ## Linked issues
-https://github.com/torstees/cmg-data-ingest/labels/id
+https://github.com/anvilprojectcmg-data-ingest/labels/id
